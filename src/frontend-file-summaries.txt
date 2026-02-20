@@ -1,0 +1,17 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for homepage and dashboard, wrapped in ThemeProvider and InternetIdentityProvider with a shared Layout component containing Header, Footer, and Toaster.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including login mutation, fetching links, rotation mode, and mutations for adding, updating, deleting links and changing rotation mode.",
+  "frontend/src/components/Header.tsx": "Application header with branding, logo, theme toggle, navigation buttons, and Login/Logout button that integrates Internet Identity authentication with proper state handling.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright notice, caffeine.ai attribution with heart icon, and Privacy Policy link that opens a modal dialog.",
+  "frontend/src/components/LinkManager.tsx": "Main dashboard component displaying statistics cards, redirect URL, and tabbed interface for managing links and rotation settings, with user state initialization via login mutation on mount.",
+  "frontend/src/components/LinkTable.tsx": "Table component displaying all links with their details, visit counts, and action buttons for editing and deleting links.",
+  "frontend/src/components/AddLinkDialog.tsx": "Modal dialog form for adding new links with title and URL validation.",
+  "frontend/src/components/EditLinkDialog.tsx": "Modal dialog form for editing existing links while preserving visit statistics.",
+  "frontend/src/components/RotationModeSelector.tsx": "Settings component with radio group cards for selecting between random and sequential rotation modes.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized with purple/violet theme for both light and dark modes.",
+  "frontend/src/hooks/useEditor.ts": "Placeholder file for editor initialization functionality.",
+  "frontend/src/config.ts": "Configuration file for creating backend actors with Internet Identity support.",
+  "frontend/src/pages/HomePage.tsx": "Landing page component with hero section, app description, feature cards, and call-to-action buttons that navigate to the dashboard using the provided hero illustration asset.",
+  "frontend/src/pages/DashboardPage.tsx": "Protected dashboard page component that checks authentication status, shows login prompt for unauthenticated users, and renders the LinkManager component for authenticated users.",
+  "frontend/src/components/PrivacyPolicyDialog.tsx": "Modal dialog component displaying comprehensive placeholder privacy policy text with scrollable content and proper sections."
+}
